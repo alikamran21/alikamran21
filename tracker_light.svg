@@ -7,9 +7,9 @@
 </style>
 <rect width="1000" height="418" rx="15" fill="#f6f8fa" stroke="#d0d7de"/>
 <text class="info" x="20.0" y="32.0" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">- Contributions </tspan><tspan class="dots">----------------------------------------</tspan></text>
-<text class="info" x="20.0" y="51.5" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Total:</tspan><tspan class="dots"> ......................................... </tspan><tspan class="val">8,663</tspan></text>
+<text class="info" x="20.0" y="51.5" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Total:</tspan><tspan class="dots"> ......................................... </tspan><tspan class="val">8,693</tspan></text>
 <text class="info" x="20.0" y="71.0" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Since:</tspan><tspan class="dots"> ................................... </tspan><tspan class="val">Jul 4, 2020</tspan></text>
-<text class="info" x="20.0" y="90.5" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Last 12 months:</tspan><tspan class="dots"> ................................ </tspan><tspan class="val">8,513</tspan></text>
+<text class="info" x="20.0" y="90.5" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Last 12 months:</tspan><tspan class="dots"> ................................ </tspan><tspan class="val">8,543</tspan></text>
 <text class="info" x="20.0" y="110.0" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Active days:</tspan><tspan class="dots"> ............................... </tspan><tspan class="val">211 / 367</tspan></text>
 <text class="info" x="20.0" y="129.5" textLength="448.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Best day:</tspan><tspan class="dots"> ............................... </tspan><tspan class="val">420 {Sep 20}</tspan></text>
 <text class="info" x="20.0" y="149.0" textLength="8.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="dots">.</tspan></text>
@@ -24,25 +24,25 @@
 <text class="info" x="436.0" y="227.0" textLength="32.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="val">100%</tspan></text>
 <text class="info" x="20.0" y="285.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Mon</tspan></text>
 <rect x="68.0" y="277.0" width="344.0" height="9" rx="2" fill="#216e39"/>
-<text class="info" x="428.0" y="285.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="val">1,501</tspan></text>
+<text class="info" x="428.0" y="285.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="val">1,511</tspan></text>
 <text class="info" x="20.0" y="305.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Tue</tspan></text>
-<rect x="68.0" y="296.5" width="316.5" height="9" rx="2" fill="#30a14e"/>
-<text class="info" x="428.0" y="305.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,381</tspan></text>
+<rect x="68.0" y="296.5" width="317.8" height="9" rx="2" fill="#30a14e"/>
+<text class="info" x="428.0" y="305.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,396</tspan></text>
 <text class="info" x="20.0" y="324.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Wed</tspan></text>
-<rect x="68.0" y="316.0" width="273.6" height="9" rx="2" fill="#30a14e"/>
-<text class="info" x="428.0" y="324.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,194</tspan></text>
+<rect x="68.0" y="316.0" width="272.3" height="9" rx="2" fill="#30a14e"/>
+<text class="info" x="428.0" y="324.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,196</tspan></text>
 <text class="info" x="20.0" y="344.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Thu</tspan></text>
-<rect x="68.0" y="335.5" width="256.0" height="9" rx="2" fill="#30a14e"/>
+<rect x="68.0" y="335.5" width="254.3" height="9" rx="2" fill="#30a14e"/>
 <text class="info" x="428.0" y="344.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,117</tspan></text>
 <text class="info" x="20.0" y="363.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Fri</tspan></text>
-<rect x="68.0" y="355.0" width="276.4" height="9" rx="2" fill="#30a14e"/>
+<rect x="68.0" y="355.0" width="274.6" height="9" rx="2" fill="#30a14e"/>
 <text class="info" x="428.0" y="363.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,206</tspan></text>
 <text class="info" x="20.0" y="383.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Sat</tspan></text>
-<rect x="68.0" y="374.5" width="237.0" height="9" rx="2" fill="#30a14e"/>
+<rect x="68.0" y="374.5" width="235.4" height="9" rx="2" fill="#30a14e"/>
 <text class="info" x="428.0" y="383.0" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,034</tspan></text>
 <text class="info" x="20.0" y="402.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Sun</tspan></text>
-<rect x="68.0" y="394.0" width="247.5" height="9" rx="2" fill="#30a14e"/>
-<text class="info" x="428.0" y="402.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,080</tspan></text>
+<rect x="68.0" y="394.0" width="246.6" height="9" rx="2" fill="#30a14e"/>
+<text class="info" x="428.0" y="402.5" textLength="40.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">1,083</tspan></text>
 <text class="info" x="548.0" y="32.0" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">- Weekly activity </tspan><tspan class="dots">------------------------------------</tspan></text>
 <rect x="548.6" y="129.5" width="6.2" height="2.0" rx="1" fill="#e1e4e8"/>
 <rect x="556.8" y="129.5" width="6.2" height="2.0" rx="1" fill="#9be9a8"/>
@@ -81,7 +81,7 @@
 <rect x="825.7" y="107.9" width="6.2" height="23.6" rx="1" fill="#30a14e"/>
 <rect x="833.9" y="109.8" width="6.2" height="21.7" rx="1" fill="#30a14e"/>
 <rect x="842.0" y="105.6" width="6.2" height="25.9" rx="1" fill="#30a14e"/>
-<rect x="850.2" y="121.1" width="6.2" height="10.4" rx="1" fill="#30a14e"/>
+<rect x="850.2" y="121.1" width="6.2" height="10.4" rx="1" fill="#40c463"/>
 <rect x="858.3" y="44.0" width="6.2" height="87.5" rx="1" fill="#216e39"/>
 <rect x="866.5" y="109.6" width="6.2" height="21.9" rx="1" fill="#30a14e"/>
 <rect x="874.6" y="85.6" width="6.2" height="45.9" rx="1" fill="#216e39"/>
@@ -96,7 +96,7 @@
 <rect x="948.0" y="106.4" width="6.2" height="25.1" rx="1" fill="#30a14e"/>
 <rect x="956.1" y="97.5" width="6.2" height="34.0" rx="1" fill="#216e39"/>
 <rect x="964.3" y="72.2" width="6.2" height="59.3" rx="1" fill="#216e39"/>
-<rect x="972.4" y="122.9" width="6.2" height="8.6" rx="1" fill="#40c463"/>
+<rect x="972.4" y="119.6" width="6.2" height="11.9" rx="1" fill="#30a14e"/>
 <text class="info dots" x="556.2" y="149.0" textLength="24.0" lengthAdjust="spacing">Jan</text>
 <text class="info dots" x="588.8" y="149.0" textLength="24.0" lengthAdjust="spacing">Feb</text>
 <text class="info dots" x="621.4" y="149.0" textLength="24.0" lengthAdjust="spacing">Mar</text>
@@ -120,7 +120,7 @@
 <text class="info" x="548.0" y="246.5" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#f1e05a">■ </tspan><tspan class="key">JavaScript:</tspan><tspan class="dots"> ........ </tspan><tspan class="val">3%</tspan><tspan class="dots"> | </tspan><tspan fill="#3178c6">■ </tspan><tspan class="key">TypeScript:</tspan><tspan class="dots"> ......... </tspan><tspan class="val">2%</tspan></text>
 <text class="info" x="548.0" y="266.0" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#f34b7d">■ </tspan><tspan class="key">C++:</tspan><tspan class="dots"> ............... </tspan><tspan class="val">1%</tspan><tspan class="dots"> | </tspan><tspan fill="#336790">■ </tspan><tspan class="key">PLpgSQL:</tspan><tspan class="dots"> ............ </tspan><tspan class="val">0%</tspan></text>
 <text class="info" x="548.0" y="305.0" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="text">- Activity </tspan><tspan class="dots">-------------------------------------------</tspan></text>
-<text class="info" x="548.0" y="324.5" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Commits:</tspan><tspan class="dots"> ......... </tspan><tspan class="val">8,461</tspan><tspan class="dots"> | </tspan><tspan class="key">PRs:</tspan><tspan class="dots"> ................. </tspan><tspan class="val">41</tspan></text>
+<text class="info" x="548.0" y="324.5" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Commits:</tspan><tspan class="dots"> ......... </tspan><tspan class="val">8,491</tspan><tspan class="dots"> | </tspan><tspan class="key">PRs:</tspan><tspan class="dots"> ................. </tspan><tspan class="val">41</tspan></text>
 <text class="info" x="548.0" y="344.0" textLength="432.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="key">. Issues:</tspan><tspan class="dots"> .............. </tspan><tspan class="val">0</tspan><tspan class="dots"> | </tspan><tspan class="key">Repos touched:</tspan><tspan class="dots"> ....... </tspan><tspan class="val">58</tspan></text>
 <text class="info" x="548.0" y="363.5" textLength="8.0" lengthAdjust="spacing" xml:space="preserve"><tspan class="dots">.</tspan></text>
 <rect x="548.0" y="370.0" width="54.0" height="19.5" fill="#da3633"/>
